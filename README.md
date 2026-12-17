@@ -14,29 +14,13 @@
 
 <br />
 
-```text
-ABOUT / WHO_AM_I
-```
+<img src="./assets/sec-about.svg" alt="01 / ABOUT" width="100%" />
 
-```python
-zahid = {
-    "nombre":      "Zahid Hidalgo Lechuga",
-    "estudio":     ["Física", "Matemáticas"],
-    "ubicacion":   "Toluca, México",
-    "intereses":   ["Computación científica", "Análisis de datos", "Simulaciones numéricas"],
-    "lenguaje":    "Python",
-    "ahora":       "Construyendo proyectos de computación científica",
-    "divulgacion": "@el_blog_de_newton",
-}
-```
-
-> *Me interesa entender cómo se mueve el mundo, y escribir código que lo simule.*
+<img src="./assets/about.svg" alt="Zahid Hidalgo Lechuga: estudia Física y Matemáticas, Toluca, México. Intereses: computación científica, análisis de datos y simulaciones numéricas. Python." width="100%" />
 
 <br />
 
-```text
-TECHNOLOGY / SPECTRUM
-```
+<img src="./assets/sec-tech.svg" alt="02 / TECHNOLOGY" width="100%" />
 
 <div align="center">
 
@@ -56,9 +40,7 @@ TECHNOLOGY / SPECTRUM
 
 <br />
 
-```text
-SELECTED / WORK
-```
+<img src="./assets/sec-work.svg" alt="03 / SELECTED WORK" width="100%" />
 
 ### 🎯 [Simulacion_MovParabolic2D](https://github.com/ZahidHL/Simulacion_MovParabolic2D)
 
@@ -82,9 +64,7 @@ Una o dos líneas: qué simula/calcula y qué resultado produce.
 <sub><code>Python</code> · <code>tema</code></sub>
 -->
 
-```text
-ROADMAP / NEXT
-```
+<img src="./assets/sec-roadmap.svg" alt="04 / ROADMAP" width="100%" />
 
 - [x] Simulación de movimiento parabólico (2 cuerpos)
 - [ ] Añadir resistencia del aire al modelo
@@ -103,9 +83,7 @@ ROADMAP / NEXT
 </div>
 -->
 
-```text
-LET'S / CONNECT
-```
+<img src="./assets/sec-connect.svg" alt="05 / LET'S CONNECT" width="100%" />
 
 <div align="center">
 
