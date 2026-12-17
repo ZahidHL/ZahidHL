@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img" xmlns:c2pa="http://c2pa.org/manifest">
 <title>AGN_line_fitter — ajuste de líneas de emisión en AGN</title>
-<desc>Proyecto destacado: AGN_line_fitter (agnfit). Ajuste conjunto de Hα + Hβ en AGN tipo 1 (MaNGA) y estimación de la masa del agujero negro. Ilustración del ajuste con datos sintéticos.</desc>
+<desc>Proyecto destacado: AGN_line_fitter (agnfit).</desc>
 <defs><linearGradient id="edge" x1="0" x2="1"><stop stop-color="#3178c6"/><stop offset="1" stop-color="#b594ff"/></linearGradient>
 <linearGradient id="nameFill" x1="0" x2="1"><stop stop-color="#ecf4ff"/><stop offset="1" stop-color="#b594ff"/></linearGradient>
 <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8a9bb9" stroke-opacity=".07"/></pattern>
@@ -56,7 +56,6 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 <text x="738" y="304" fill="#8a9bb9" fill-opacity=".7" font-size="9">6480</text><text x="944" y="304" text-anchor="end" fill="#8a9bb9" fill-opacity=".7" font-size="9">6680 Å</text>
 <rect class="scan" x="738" y="114" width="1.5" height="176" fill="#b594ff" style="--w:206px"/>
 <circle cx="516" cy="314" r="3" fill="#ecf4ff"/><text x="524" y="317" fill="#8a9bb9" font-size="9">datos</text><circle cx="578" cy="314" r="3" fill="#8de0b8"/><text x="586" y="317" fill="#8a9bb9" font-size="9">delgadas</text><circle cx="654" cy="314" r="3" fill="#ff9a4d"/><text x="662" y="317" fill="#8a9bb9" font-size="9">ancha</text><circle cx="718" cy="314" r="3" fill="#7fb0ff"/><text x="726" y="317" fill="#8a9bb9" font-size="9">ajuste total</text><circle cx="824" cy="314" r="3" fill="#8a9bb9"/><text x="832" y="317" fill="#8a9bb9" font-size="9">residuales/σ</text>
-<text x="944" y="102" text-anchor="end" fill="#8a9bb9" fill-opacity=".6" font-size="9" letter-spacing="1">ejemplo ilustrativo</text>
 <rect x="500" y="338" width="460" height="84" rx="14" fill="#060912" stroke="#8a9bb9" stroke-opacity=".2"/>
 <g font-size="12"><g class="ty" style="animation-delay:3s"><text x="518" y="364" fill="#b594ff">$</text><text x="534" y="364" fill="#ecf4ff">agnfit --nuevo 8615-3701 --z 0.06179544</text></g>
 <g class="ty" style="animation-delay:3.5s"><text x="518" y="385" fill="#b594ff">$</text><text x="534" y="385" fill="#ecf4ff">agnfit 8615-3701.fit</text></g>
