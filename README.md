@@ -42,18 +42,7 @@
 
 <img src="./assets/sec-work.svg" alt="03 / SELECTED WORK" width="100%" />
 
-### 🎯 [Simulacion_MovParabolic2D](https://github.com/ZahidHL/Simulacion_MovParabolic2D)
-
-Simulación del movimiento parabólico de **dos cuerpos** bajo la gravedad. Calcula las trayectorias de dos proyectiles lanzados con distintas condiciones iniciales (velocidad, ángulo y posición) y guarda los resultados para visualizarlos.
-
-```text
-entrada   v0 · θ · (x0, y0) · pasos        →   2Parabolico.py
-salida    2Parabolico.xyz  (visualización 3D)
-          2Parabolico.dat  (datos para graficar)
-extras    alcance máximo · altura máxima
-```
-
-<sub><code>Python</code> · <code>Física computacional</code> · <code>Simulación numérica</code></sub>
+<a href="https://github.com/ZahidHL/AGN_line_fitter"><img src="./assets/project-agnfit.svg" alt="AGN_line_fitter: ajuste conjunto de Hα + Hβ en AGN tipo 1 (MaNGA) y estimación de la masa del agujero negro. Python, SciPy, Astropy." width="100%" /></a>
 
 <br />
 
