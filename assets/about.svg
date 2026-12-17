@@ -1,209 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400" role="img" xmlns:c2pa="http://c2pa.org/manifest">
-  
-  <title>Sobre mí — Zahid Hidalgo Lechuga</title>
-  <desc>Zahid Hidalgo Lechuga.</desc>
-  
-  <defs>
-    <linearGradient id="edge" x1="0" x2="1"><stop stop-color="#3178c6"/>
-      <stop offset="1" stop-color="#b594ff"/>
-    </linearGradient>
-    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
-      <stop stop-color="#3178c6"/>
-      <stop offset="1" stop-color="#b594ff"/>
-    </linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#8a9bb9" stroke-opacity=".08"/>
-    </pattern>
-    <radialGradient id="halo">
-      <stop stop-color="#3178c6" stop-opacity=".2"/>
-      <stop offset="1" stop-color="#3178c6" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="nuc">
-      <stop stop-color="#fff6d8"/>
-      <stop offset="1" stop-color="#ff8a3d" stop-opacity="0"/>
-    </radialGradient></defs>
-  <style>
-    @keyframes in{from{opacity:0;transform:translateX(-10px)}to{opacity:1;transform:translateX(0)}}
-    @keyframes blink{50%{opacity:0}}
-    @keyframes spin{to{transform:rotate(360deg)}}
-    @keyframes breathe{50%{opacity:.4}}
-    .ln{animation:in .5s ease-out backwards}.cur{animation:blink 1.1s steps(1) infinite}
-    .o1{transform-origin:810px 118px;animation:spin 40s linear infinite}.pulse{animation:breathe 3s ease-in-out infinite}
-    @media(prefers-reduced-motion:reduce){.ln,.cur,.o1,.pulse{animation:none}}
-    text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
-  </style>
-  <rect width="1000" height="400" rx="24" fill="#080c18"/>
-  <rect x="1" y="1" width="998" height="398" rx="23" fill="url(#grid)" stroke="#3178c6" stroke-opacity=".3"/>
-  
-  <ellipse cx="810" cy="130" rx="190" ry="150" fill="url(#halo)"/>
-  <circle cx="34" cy="26" r="5" fill="#3178c6"/>
-  <circle cx="54" cy="26" r="5" fill="#b594ff"/>
-  <circle cx="74" cy="26" r="5" fill="#8a9bb9" fill-opacity=".6"/>
-  <text x="100" y="30" fill="#8a9bb9" font-size="11" letter-spacing="2">zahid.py</text>
-  <text x="960" y="30" text-anchor="end" fill="#8a9bb9" font-size="11" letter-spacing="2">PYTHON 3</text>
-  <path d="M0 52H1000" stroke="#8a9bb9" stroke-opacity=".2"/>
-  <path d="M660 52V400" stroke="#8a9bb9" stroke-opacity=".2"/>
-  <g class="ln" style="animation-delay:0.25s">
-    <text x="64" y="84" text-anchor="end" fill="#8a9bb9" fill-opacity=".45" font-size="11">1</text>
-    <text x="82" y="84" font-size="12.5" xml:space="preserve" style="white-space:pre">
-      <tspan fill="#ecf4ff">zahid</tspan>
-      <tspan fill="#b594ff"> = </tspan>
-      <tspan fill="#8a9bb9">{</tspan>
-    </text>
-  </g>
-  <g class="ln" style="animation-delay:0.41s">
-    <text x="64" y="105" text-anchor="end" fill="#8a9bb9" fill-opacity=".45" font-size="11">2</text>
-    <text x="82" y="105" font-size="12.5" xml:space="preserve" style="white-space:pre">
-      <tspan fill="#8a9bb9">    </tspan>
-      <tspan fill="#7fb0ff">"name"</tspan>
-      <tspan fill="#8a9bb9">:</tspan>
-      <tspan fill="#8a9bb9">      </tspan>
-      <tspan fill="#8de0b8">"Zahid Hidalgo Lechuga"</tspan>
-      <tspan fill="#8a9bb9">,</tspan>
-    </text>
-  </g>
-  <g class="ln" style="animation-delay:0.57s">
-    <text x="64" y="126" text-anchor="end" fill="#8a9bb9" fill-opacity=".45" font-size="11">3</text>
-    <text x="82" y="126" font-size="12.5" xml:space="preserve" style="white-space:pre">
-      <tspan fill="#8a9bb9">    </tspan>
-      <tspan fill="#7fb0ff">"estudies"</tspan>
-      <tspan fill="#8a9bb9">:</tspan>
-      <tspan fill="#8a9bb9">     </tspan>
-      <tspan fill="#8a9bb9">[</tspan>
-      <tspan fill="#8de0b8">"Physics"</tspan>
-      <tspan fill="#8a9bb9">]</tspan>
-      <tspan fill="#8a9bb9">,</tspan>
-    </text>
-  </g>
-  <g class="ln" style="animation-delay:0.73s">
-    <text x="64" y="147" text-anchor="end" fill="#8a9bb9" fill-opacity=".45" font-size="11">4</text>
-    <text x="82" y="147" font-size="12.5" xml:space="preserve" style="white-space:pre">
-      <tspan fill="#8a9bb9">    </tspan>
-      <tspan fill="#7fb0ff">"location"</tspan>
-      <tspan fill="#8a9bb9">:</tspan>
-      <tspan fill="#8a9bb9">   </tspan>
-      <tspan fill="#8de0b8">"Toluca, México"</tspan>
-      <tspan fill="#8a9bb9">,</tspan>
-    </text>
-  </g>
-  <g class="ln" style="animation-delay:0.89s">
-    <text x="64" y="168" text-anchor="end" fill="#8a9bb9" fill-opacity=".45" font-size="11">5</text>
-    <text x="82" y="168" font-size="12.5" xml:space="preserve" style="white-space:pre">
-      <tspan fill="#8a9bb9">    </tspan>
-      <tspan fill="#7fb0ff">"interests"</tspan>
-      <tspan fill="#8a9bb9">:</tspan>
-      <tspan fill="#8a9bb9">   </tspan>
-      <tspan fill="#8a9bb9">[</tspan>
-    </text>
-  </g>
-  <g class="ln" style="animation-delay:1.05s">
-    <text x="64" y="189" text-anchor="end" fill="#8a9bb9" fill-opacity=".45" font-size="11">6</text>
-    <text x="82" y="189" font-size="12.5" xml:space="preserve" style="white-space:pre">
-      <tspan fill="#8a9bb9">        </tspan>
-      <tspan fill="#8de0b8">"Scientific Computing"</tspan>
-      <tspan fill="#8a9bb9">,</tspan>
-    </text>
-  </g>
-  <g class="ln" style="animation-delay:1.21s">
-    <text x="64" y="210" text-anchor="end" fill="#8a9bb9" fill-opacity=".45" font-size="11">7</text>
-    <text x="82" y="210" font-size="12.5" xml:space="preserve" style="white-space:pre">
-      <tspan fill="#8a9bb9">        </tspan>
-      <tspan fill="#8de0b8">"Data Analysis"</tspan>
-      <tspan fill="#8a9bb9">,</tspan>
-    </text>
-  </g>
-  <g class="ln" style="animation-delay:1.37s">
-    <text x="64" y="231" text-anchor="end" fill="#8a9bb9" fill-opacity=".45" font-size="11">8</text>
-    <text x="82" y="231" font-size="12.5" xml:space="preserve" style="white-space:pre">
-      <tspan fill="#8a9bb9">        </tspan>
-      <tspan fill="#8de0b8">"Numerical Simulations"</tspan>
-      <tspan fill="#8a9bb9">,</tspan>
-    </text>
-  </g>
-  <g class="ln" style="animation-delay:1.53s">
-    <text x="64" y="252" text-anchor="end" fill="#8a9bb9" fill-opacity=".45" font-size="11">9</text>
-    <text x="82" y="252" font-size="12.5" xml:space="preserve" style="white-space:pre">
-      <tspan fill="#8a9bb9">    </tspan>
-      <tspan fill="#8a9bb9">]</tspan>
-      <tspan fill="#8a9bb9">,</tspan>
-    </text>
-  </g>
-  <g class="ln" style="animation-delay:1.69s">
-    <text x="64" y="273" text-anchor="end" fill="#8a9bb9" fill-opacity=".45" font-size="11">10</text>
-    <text x="82" y="273" font-size="12.5" xml:space="preserve" style="white-space:pre">
-      <tspan fill="#8a9bb9">    </tspan>
-      <tspan fill="#7fb0ff">"lenguaje"</tspan>
-      <tspan fill="#8a9bb9">:</tspan>
-      <tspan fill="#8a9bb9">    </tspan>
-      <tspan fill="#8de0b8">"Python"</tspan>
-      <tspan fill="#8a9bb9">,</tspan></text>
-  </g>
-  <g class="ln" style="animation-delay:1.85s">
-    <text x="64" y="294" text-anchor="end" fill="#8a9bb9" fill-opacity=".45" font-size="11">11</text>
-    <text x="82" y="294" font-size="12.5" xml:space="preserve" style="white-space:pre">
-      <tspan fill="#8a9bb9">    </tspan>
-      <tspan fill="#7fb0ff">"now"</tspan>
-      <tspan fill="#8a9bb9">:</tspan>
-      <tspan fill="#8a9bb9">       </tspan>
-      <tspan fill="#8de0b8">"Building scientific computing projects"</tspan>
-      <tspan fill="#8a9bb9">,</tspan>
-    </text>
-  </g>
-  <g class="ln" style="animation-delay:2.01s">
-    <text x="64" y="315" text-anchor="end" fill="#8a9bb9" fill-opacity=".45" font-size="11">12</text>
-    <text x="82" y="315" font-size="12.5" xml:space="preserve" style="white-space:pre">
-      <tspan fill="#8a9bb9">    </tspan>
-      <tspan fill="#7fb0ff">"divulgation"</tspan>
-      <tspan fill="#8a9bb9">:</tspan>
-      <tspan fill="#8a9bb9"> </tspan>
-      <tspan fill="#8de0b8">"@el_blog_de_newton"</tspan>
-      <tspan fill="#8a9bb9">,</tspan>
-    </text>
-  </g>
-  <g class="ln" style="animation-delay:2.17s">
-    <text x="64" y="336" text-anchor="end" fill="#8a9bb9" fill-opacity=".45" font-size="11">13</text>
-    <text x="82" y="336" font-size="12.5" xml:space="preserve" style="white-space:pre">
-      <tspan fill="#8a9bb9">}</tspan>
-    </text>
-  </g>
-  <g class="ln" style="animation-delay:2.33s">
-    <text x="64" y="357" text-anchor="end" fill="#8a9bb9" fill-opacity=".45" font-size="11">14</text>
-    <text x="82" y="357" font-size="12.5" xml:space="preserve" style="white-space:pre">
-      <tspan fill="#b594ff">&gt;&gt;&gt; </tspan>
-    </text>
-  </g>
-  <rect class="cur" x="112.6" y="346" width="7" height="14" fill="#b594ff"/>
-  
+<title>Sobre mí — Zahid Hidalgo Lechuga</title>
+<desc>Zahid Hidalgo Lechuga. Estudia Física.</desc>
+<defs><linearGradient id="edge" x1="0" x2="1"><stop stop-color="#3178c6"/><stop offset="1" stop-color="#b594ff"/></linearGradient>
+<linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#3178c6"/><stop offset="1" stop-color="#b594ff"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8a9bb9" stroke-opacity=".08"/></pattern>
+<radialGradient id="halo"><stop stop-color="#3178c6" stop-opacity=".2"/><stop offset="1" stop-color="#3178c6" stop-opacity="0"/></radialGradient>
+<radialGradient id="nuc"><stop stop-color="#fff6d8"/><stop offset="1" stop-color="#ff8a3d" stop-opacity="0"/></radialGradient></defs>
+<style>
+@keyframes in{from{opacity:0;transform:translateX(-10px)}to{opacity:1;transform:translateX(0)}}
+@keyframes blink{50%{opacity:0}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes breathe{50%{opacity:.4}}
+.ln{animation:in .5s ease-out backwards}.cur{animation:blink 1.1s steps(1) infinite}
+.o1{transform-origin:810px 118px;animation:spin 40s linear infinite}.pulse{animation:breathe 3s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.ln,.cur,.o1,.pulse{animation:none}}
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+</style>
+<rect width="1000" height="400" rx="24" fill="#080c18"/><rect x="1" y="1" width="998" height="398" rx="23" fill="url(#grid)" stroke="#3178c6" stroke-opacity=".3"/>
+<ellipse cx="810" cy="130" rx="190" ry="150" fill="url(#halo)"/>
+<circle cx="34" cy="26" r="5" fill="#3178c6"/><circle cx="54" cy="26" r="5" fill="#b594ff"/><circle cx="74" cy="26" r="5" fill="#8a9bb9" fill-opacity=".6"/>
+<text x="100" y="30" fill="#8a9bb9" font-size="11" letter-spacing="2">zahid.py</text>
+<text x="960" y="30" text-anchor="end" fill="#8a9bb9" font-size="11" letter-spacing="2">PYTHON 3</text>
+<path d="M0 52H1000" stroke="#8a9bb9" stroke-opacity=".2"/><path d="M660 52V400" stroke="#8a9bb9" stroke-opacity=".2"/>
+<g class="ln" style="animation-delay:0.25s"><text x="64" y="84" text-anchor="end" fill="#8a9bb9" fill-opacity=".45" font-size="11">1</text><text x="82" y="84" font-size="12.5" xml:space="preserve" style="white-space:pre"><tspan fill="#ecf4ff">zahid</tspan><tspan fill="#b594ff"> = </tspan><tspan fill="#8a9bb9">{</tspan></text></g><g class="ln" style="animation-delay:0.41s"><text x="64" y="105" text-anchor="end" fill="#8a9bb9" fill-opacity=".45" font-size="11">2</text><text x="82" y="105" font-size="12.5" xml:space="preserve" style="white-space:pre"><tspan fill="#8a9bb9">    </tspan><tspan fill="#7fb0ff">"name"</tspan><tspan fill="#8a9bb9">:</tspan><tspan fill="#8a9bb9">      </tspan><tspan fill="#8de0b8">"Zahid Hidalgo Lechuga"</tspan><tspan fill="#8a9bb9">,</tspan></text></g><g class="ln" style="animation-delay:0.57s"><text x="64" y="126" text-anchor="end" fill="#8a9bb9" fill-opacity=".45" font-size="11">3</text><text x="82" y="126" font-size="12.5" xml:space="preserve" style="white-space:pre"><tspan fill="#8a9bb9">    </tspan><tspan fill="#7fb0ff">"estudies"</tspan><tspan fill="#8a9bb9">:</tspan><tspan fill="#8a9bb9">     </tspan><tspan fill="#8a9bb9">[</tspan><tspan fill="#8de0b8">"Physics"</tspan><tspan fill="#8a9bb9">]</tspan><tspan fill="#8a9bb9">,</tspan></text></g><g class="ln" style="animation-delay:0.73s"><text x="64" y="147" text-anchor="end" fill="#8a9bb9" fill-opacity=".45" font-size="11">4</text><text x="82" y="147" font-size="12.5" xml:space="preserve" style="white-space:pre"><tspan fill="#8a9bb9">    </tspan><tspan fill="#7fb0ff">"location"</tspan><tspan fill="#8a9bb9">:</tspan><tspan fill="#8a9bb9">   </tspan><tspan fill="#8de0b8">"Toluca, México"</tspan><tspan fill="#8a9bb9">,</tspan></text></g><g class="ln" style="animation-delay:0.89s"><text x="64" y="168" text-anchor="end" fill="#8a9bb9" fill-opacity=".45" font-size="11">5</text><text x="82" y="168" font-size="12.5" xml:space="preserve" style="white-space:pre"><tspan fill="#8a9bb9">    </tspan><tspan fill="#7fb0ff">"interests"</tspan><tspan fill="#8a9bb9">:</tspan><tspan fill="#8a9bb9">   </tspan><tspan fill="#8a9bb9">[</tspan></text></g><g class="ln" style="animation-delay:1.05s"><text x="64" y="189" text-anchor="end" fill="#8a9bb9" fill-opacity=".45" font-size="11">6</text><text x="82" y="189" font-size="12.5" xml:space="preserve" style="white-space:pre"><tspan fill="#8a9bb9">        </tspan><tspan fill="#8de0b8">"Scientific Computing"</tspan><tspan fill="#8a9bb9">,</tspan></text></g><g class="ln" style="animation-delay:1.21s"><text x="64" y="210" text-anchor="end" fill="#8a9bb9" fill-opacity=".45" font-size="11">7</text><text x="82" y="210" font-size="12.5" xml:space="preserve" style="white-space:pre"><tspan fill="#8a9bb9">        </tspan><tspan fill="#8de0b8">"Data Analysis"</tspan><tspan fill="#8a9bb9">,</tspan></text></g><g class="ln" style="animation-delay:1.37s"><text x="64" y="231" text-anchor="end" fill="#8a9bb9" fill-opacity=".45" font-size="11">8</text><text x="82" y="231" font-size="12.5" xml:space="preserve" style="white-space:pre"><tspan fill="#8a9bb9">        </tspan><tspan fill="#8de0b8">"Numerical Simulation"</tspan><tspan fill="#8a9bb9">,</tspan></text></g><g class="ln" style="animation-delay:1.53s"><text x="64" y="252" text-anchor="end" fill="#8a9bb9" fill-opacity=".45" font-size="11">9</text><text x="82" y="252" font-size="12.5" xml:space="preserve" style="white-space:pre"><tspan fill="#8a9bb9">    </tspan><tspan fill="#8a9bb9">]</tspan><tspan fill="#8a9bb9">,</tspan></text></g><g class="ln" style="animation-delay:1.69s"><text x="64" y="273" text-anchor="end" fill="#8a9bb9" fill-opacity=".45" font-size="11">10</text><text x="82" y="273" font-size="12.5" xml:space="preserve" style="white-space:pre"><tspan fill="#8a9bb9">    </tspan><tspan fill="#7fb0ff">"lenguaje"</tspan><tspan fill="#8a9bb9">:</tspan><tspan fill="#8a9bb9">    </tspan><tspan fill="#8de0b8">"Python"</tspan><tspan fill="#8a9bb9">,</tspan></text></g><g class="ln" style="animation-delay:1.85s"><text x="64" y="294" text-anchor="end" fill="#8a9bb9" fill-opacity=".45" font-size="11">11</text><text x="82" y="294" font-size="12.5" xml:space="preserve" style="white-space:pre"><tspan fill="#8a9bb9">    </tspan><tspan fill="#7fb0ff">"now"</tspan><tspan fill="#8a9bb9">:</tspan><tspan fill="#8a9bb9">       </tspan><tspan fill="#8de0b8">"Building scientific computing projects"</tspan><tspan fill="#8a9bb9">,</tspan></text></g><g class="ln" style="animation-delay:2.01s"><text x="64" y="315" text-anchor="end" fill="#8a9bb9" fill-opacity=".45" font-size="11">12</text><text x="82" y="315" font-size="12.5" xml:space="preserve" style="white-space:pre"><tspan fill="#8a9bb9">    </tspan><tspan fill="#7fb0ff">"divulgation"</tspan><tspan fill="#8a9bb9">:</tspan><tspan fill="#8a9bb9"> </tspan><tspan fill="#8de0b8">"@el_blog_de_newton"</tspan><tspan fill="#8a9bb9">,</tspan></text></g><g class="ln" style="animation-delay:2.17s"><text x="64" y="336" text-anchor="end" fill="#8a9bb9" fill-opacity=".45" font-size="11">13</text><text x="82" y="336" font-size="12.5" xml:space="preserve" style="white-space:pre"><tspan fill="#8a9bb9">}</tspan></text></g><g class="ln" style="animation-delay:2.33s"><text x="64" y="357" text-anchor="end" fill="#8a9bb9" fill-opacity=".45" font-size="11">14</text><text x="82" y="357" font-size="12.5" xml:space="preserve" style="white-space:pre"><tspan fill="#b594ff">&gt;&gt;&gt; </tspan></text></g><rect class="cur" x="112.6" y="346" width="7" height="14" fill="#b594ff"/>
 <g class="o1" fill="none" stroke="url(#edge)" stroke-opacity=".7" stroke-width="1.2">
-<ellipse cx="810" cy="118" rx="52" ry="19"/>
-  <ellipse cx="810" cy="118" rx="52" ry="19" transform="rotate(60 810 118)"/>
-  <ellipse cx="810" cy="118" rx="52" ry="19" transform="rotate(120 810 118)"/></g>
-<circle class="pulse" cx="810" cy="118" r="14" fill="url(#nuc)"/>
-  <circle cx="810" cy="118" r="3.5" fill="#fff6d8"/>
-<g fill="#ecf4ff"><circle r="2.6" fill="#7fb0ff">
-  <animateMotion dur="3.2s" repeatCount="indefinite" path="M-52,0a52,19 0 1,0 104,0a52,19 0 1,0 -104,0" />
-</circle>
-</g>
-<g transform="translate(810 118)">
-  <g transform="rotate(60)">
-    <circle r="2.6" fill="#b594ff">
-      <animateMotion dur="4.4s" repeatCount="indefinite" path="M-52,0a52,19 0 1,0 104,0a52,19 0 1,0 -104,0"/>
-    </circle>
-  </g>
-<g transform="rotate(120)">
-  <circle r="2.6" fill="#ecf4ff">
-    <animateMotion dur="3.8s" repeatCount="indefinite" path="M-52,0a52,19 0 1,0 104,0a52,19 0 1,0 -104,0"/>
-  </circle>
-</g>
-</g>
+<ellipse cx="810" cy="118" rx="52" ry="19"/><ellipse cx="810" cy="118" rx="52" ry="19" transform="rotate(60 810 118)"/><ellipse cx="810" cy="118" rx="52" ry="19" transform="rotate(120 810 118)"/></g>
+<circle class="pulse" cx="810" cy="118" r="14" fill="url(#nuc)"/><circle cx="810" cy="118" r="3.5" fill="#fff6d8"/>
+<g fill="#ecf4ff"><circle r="2.6" fill="#7fb0ff"><animateMotion dur="3.2s" repeatCount="indefinite" path="M-52,0a52,19 0 1,0 104,0a52,19 0 1,0 -104,0" /></circle></g>
+<g transform="translate(810 118)"><g transform="rotate(60)"><circle r="2.6" fill="#b594ff"><animateMotion dur="4.4s" repeatCount="indefinite" path="M-52,0a52,19 0 1,0 104,0a52,19 0 1,0 -104,0"/></circle></g>
+<g transform="rotate(120)"><circle r="2.6" fill="#ecf4ff"><animateMotion dur="3.8s" repeatCount="indefinite" path="M-52,0a52,19 0 1,0 104,0a52,19 0 1,0 -104,0"/></circle></g></g>
 <rect x="690" y="236" width="3" height="68" rx="1.5" fill="url(#bar)"/>
-<g font-size="15" fill="#ecf4ff" font-style="italic">
-  <text x="708" y="252">Physics, mathematics, or code?</text>
-  <text x="708" y="274">I love talking </text>
-  <text x="708" y="296">about all three.</text>
-</g>
-<metadata>
-  <c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxNGVhYmRhMy00NTdhLTQzMzUtYTg4ZS03ZTQxODRmYWYzMGMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaAwnOsFEjtwXljDJEeCakDcAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpmZTk3M2ZmZC0yMzM0LTQzNmYtOTgwYS0zZjI5NTgxMDAzYzNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo3Sv9ZXG3AdltK7pdNCuPSAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg4SkVwyPACLg9QneCvPKWnJyEMdSAHjVxVS04R1TCG5qkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaEQx+sAKKKxjkPamB+tMIh4AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYID2k5mwjpDFaU0myAA+D4FtZ1UpjMfcgEFJBJbsvCfgsZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSV6Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjE0ZWFiZGEzLTQ1N2EtNDMzNS1hODhlLTdlNDE4NGZhZjMwYy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmM0YTE5NzQyLTljMzItNGQ2OC1iYzQyLTE5OTVjNmI5MDU0M3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDhKRXDI8AIuD1Cd4K88pacnIQx1IAeNXFVLThHVMIbmqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggFyqjjtGkcf62SQR9iEtImVISsS0SkmMA9NjGNfu+1n+iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggmg6jZRNlY5KBcG76IeDXEorSP9MceU68iCzDYKvi2bt0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQP5u2VipBQcanl0DEWEaOIwPj7e+wOoeYzLJGA7R0Y5NytogGSn2IjxTr9f4lfbcr1llzd/HJGtKBP+IwXcpKHw=
-  </c2pa:manifest>
-</metadata>
-</svg>
+<g font-size="15" fill="#ecf4ff" font-style="italic"><text x="708" y="252">
+Why complicate it? You</text><text x="708" y="274">could just add more</text><text x="708" y="296">more.</text></g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxNGVhYmRhMy00NTdhLTQzMzUtYTg4ZS03ZTQxODRmYWYzMGMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaAwnOsFEjtwXljDJEeCakDcAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpmZTk3M2ZmZC0yMzM0LTQzNmYtOTgwYS0zZjI5NTgxMDAzYzNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo3Sv9ZXG3AdltK7pdNCuPSAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg4SkVwyPACLg9QneCvPKWnJyEMdSAHjVxVS04R1TCG5qkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaEQx+sAKKKxjkPamB+tMIh4AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYID2k5mwjpDFaU0myAA+D4FtZ1UpjMfcgEFJBJbsvCfgsZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSV6Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjE0ZWFiZGEzLTQ1N2EtNDMzNS1hODhlLTdlNDE4NGZhZjMwYy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmM0YTE5NzQyLTljMzItNGQ2OC1iYzQyLTE5OTVjNmI5MDU0M3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDhKRXDI8AIuD1Cd4K88pacnIQx1IAeNXFVLThHVMIbmqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggFyqjjtGkcf62SQR9iEtImVISsS0SkmMA9NjGNfu+1n+iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggmg6jZRNlY5KBcG76IeDXEorSP9MceU68iCzDYKvi2bt0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQP5u2VipBQcanl0DEWEaOIwPj7e+wOoeYzLJGA7R0Y5NytogGSn2IjxTr9f4lfbcr1llzd/HJGtKBP+IwXcpKHw=</c2pa:manifest></metadata></svg>
