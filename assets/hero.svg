@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="570" viewBox="0 0 1000 570" role="img" xmlns:c2pa="http://c2pa.org/manifest">
-<title>Zahid Hidalgo Lechuga — Living Identity</title>
-<desc>Animated dotted portrait of a black hole with jets, and name. Physics and Mathematics student, scientific computing with Python.</desc>
+<title>Zahid Hidalgo Lechuga — Git Identity</title>
+<desc>.</desc>
 <defs><linearGradient id="edge"><stop stop-color="#3178c6"/><stop offset="1" stop-color="#b594ff"/></linearGradient>
 <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8a9bb9" stroke-opacity=".08"/></pattern>
 <radialGradient id="core"><stop stop-color="#ffe9b0" stop-opacity=".55"/><stop offset="1" stop-color="#ff8a3d" stop-opacity="0"/></radialGradient><radialGradient id="halo"><stop stop-color="#3178c6" stop-opacity=".16"/><stop offset="1" stop-color="#3178c6" stop-opacity="0"/></radialGradient>
