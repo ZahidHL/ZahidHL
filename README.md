@@ -8,8 +8,7 @@
 
 <div align="center">
 
-<a href="https://github.com/ZahidHL"><img src="https://img.shields.io/badge/GITHUB-080c18?style=for-the-badge&logo=github&logoColor=ecf4ff&labelColor=080c18&color=3178c6" alt="GitHub" /></a>
-<a href="https://www.instagram.com/el_blog_de_newton"><img src="https://img.shields.io/badge/EL_BLOG_DE_NEWTON-080c18?style=for-the-badge&logo=instagram&logoColor=ecf4ff&labelColor=080c18&color=b594ff" alt="Instagram: el_blog_de_newton" /></a>
+<a href="https://github.com/ZahidHL"><img src="./assets/btn-github.svg" alt="GitHub @ZahidHL" height="76" /></a>&nbsp;&nbsp;&nbsp;<a href="https://www.instagram.com/el_blog_de_newton"><img src="./assets/btn-instagram.svg" alt="Instagram @el_blog_de_newton" height="76" /></a>
 
 </div>
 
