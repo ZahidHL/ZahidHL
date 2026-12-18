@@ -6,14 +6,6 @@
 
 <br />
 
-<div align="center">
-
-<a href="https://github.com/ZahidHL"><img src="./assets/btn-github.svg" alt="GitHub @ZahidHL" height="76" /></a>&nbsp;&nbsp;&nbsp;<a href="https://www.instagram.com/el_blog_de_newton"><img src="./assets/btn-instagram.svg" alt="Instagram @el_blog_de_newton" height="76" /></a>
-
-</div>
-
-<br />
-
 <img src="./assets/sec-about.svg" alt="01 / ABOUT" width="100%" />
 
 <img src="./assets/about.svg" alt="Zahid Hidalgo Lechuga: estudia Física y Matemáticas, Toluca, México. Intereses: computación científica, análisis de datos y simulaciones numéricas. Python." width="100%" />
