@@ -55,11 +55,7 @@ Una o dos líneas: qué simula/calcula y qué resultado produce.
 
 <img src="./assets/sec-roadmap.svg" alt="04 / ROADMAP" width="100%" />
 
-- [x] Simulación de movimiento parabólico (2 cuerpos)
-- [ ] Añadir resistencia del aire al modelo
-- [ ] Graficar las trayectorias con Python
-- [ ] Un proyecto de análisis de datos
-- [ ] Otro sistema físico: oscilador, péndulo, órbitas…
+<img src="./assets/roadmap.svg" alt="Roadmap: hecho: simulación de movimiento parabólico y AGN_line_fitter. Siguiente: resistencia del aire, graficar trayectorias, análisis de datos, otro sistema físico." width="100%" />
 
 <br />
 
@@ -74,14 +70,10 @@ Una o dos líneas: qué simula/calcula y qué resultado produce.
 
 <img src="./assets/sec-connect.svg" alt="05 / LET'S CONNECT" width="100%" />
 
+<img src="./assets/connect.svg" alt="¿Física, matemáticas o código? Me encanta platicar de las tres." width="100%" />
+
 <div align="center">
 
-¿Física, matemáticas o código? Me encanta platicar de las tres.
-
-<br />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3178c6,100:b594ff&height=110&section=footer" width="100%" alt="" />
-
-<sub><code>dr/dt = v · dv/dt = g</code></sub>
+<a href="https://github.com/ZahidHL"><img src="./assets/btn-github.svg" alt="GitHub @ZahidHL" height="76" /></a>&nbsp;&nbsp;&nbsp;<a href="https://www.instagram.com/el_blog_de_newton"><img src="./assets/btn-instagram.svg" alt="Instagram @el_blog_de_newton" height="76" /></a>
 
 </div>
